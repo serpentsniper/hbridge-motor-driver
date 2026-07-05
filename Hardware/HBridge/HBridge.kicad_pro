@@ -546,7 +546,7 @@
   },
   "pcbnew": {
     "last_paths": {
-      "idf": "",
+      "idf": "../../CAD/HBridge.emn",
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
