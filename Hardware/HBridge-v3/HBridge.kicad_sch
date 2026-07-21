@@ -3,7 +3,14 @@
 	(generator "eeschema")
 	(generator_version "10.0")
 	(uuid "d3c427bb-09bc-4778-8ac3-d8267d36109f")
-	(paper "A4")
+	(paper "A5")
+	(title_block
+		(title "Dual H-Bridge Motor Controller")
+		(date "2026-07-21")
+		(rev "v3")
+		(company "University of Bath")
+		(comment 1 "scg63")
+	)
 	(lib_symbols
 		(symbol "Connector_Generic:Conn_01x02"
 			(pin_names
@@ -1722,6 +1729,26 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "Screw-in connectors"
+		(exclude_from_sim no)
+		(at 111.76 18.542 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6ffb47e4-fe05-4110-9ac4-47e8125af4a2")
+	)
+	(text "Decoupling Capacitor"
+		(exclude_from_sim no)
+		(at 111.76 62.992 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "f55b6c72-60b3-4a24-a706-4d763321a573")
+	)
 	(junction
 		(at 50.8 36.83)
 		(diameter 0)
@@ -3156,8 +3183,8 @@
 		)
 	)
 	(sheet
-		(at 173.99 163.195)
-		(size 111.125 34.925)
+		(at 118.11 87.63)
+		(size 80.01 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -3172,7 +3199,7 @@
 		)
 		(uuid "835e283f-1de5-4dbb-a036-db62f26835cf")
 		(property "Sheetname" "H_Bridge_Ch1"
-			(at 173.99 162.4834 0)
+			(at 118.11 86.9184 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3183,7 +3210,7 @@
 			)
 		)
 		(property "Sheetfile" "ch1.kicad_sch"
-			(at 173.99 198.7046 0)
+			(at 118.11 92.0246 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3202,8 +3229,8 @@
 		)
 	)
 	(sheet
-		(at 173.99 118.745)
-		(size 111.125 40.64)
+		(at 118.11 97.79)
+		(size 80.01 3.81)
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -3218,7 +3245,7 @@
 		)
 		(uuid "c0b8a2f3-ef41-4a47-82fb-77d8fd31fa9e")
 		(property "Sheetname" "H_Bridge_Ch2"
-			(at 173.99 118.0334 0)
+			(at 118.11 97.0784 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3229,7 +3256,7 @@
 			)
 		)
 		(property "Sheetfile" "ch2.kicad_sch"
-			(at 173.99 159.9696 0)
+			(at 118.11 102.1846 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
