@@ -83,16 +83,26 @@ Read this before you build one.
 
 ## Regenerating the images
 
-Every image in `Images/` comes out of `kicad-cli`. One script rebuilds all of them:
+Every image in `Images/` comes out of `kicad-cli`. Run these from `Hardware/HBridge-v4/`.
 
 ```sh
-sh scripts/render.sh
+K="$HOME/AppData/Local/Programs/KiCad/10.0/bin/kicad-cli.exe"
+
+"$K" sch export pdf -o ../../Images/schematic.pdf HBridge.kicad_sch
+"$K" sch export svg --exclude-drawing-sheet -o ../../Images/sch HBridge.kicad_sch
+"$K" pcb render -o ../../Images/pcb_top.png --side top --zoom 0.9 \
+    -w 1600 --height 1200 --background opaque --quality high HBridge.kicad_pcb
+"$K" pcb render -o ../../Images/pcb_3d.png --side top --rotate "-30,0,25" --zoom 0.85 \
+    -w 1600 --height 1200 --background opaque --quality high --perspective HBridge.kicad_pcb
 ```
 
-If KiCad is installed somewhere else, point the script at it:
+`kicad-cli` writes the schematic SVGs with a transparent background, which makes
+them unreadable on a dark page. Add a white rectangle to each one after export:
 
 ```sh
-KICAD_CLI="/path/to/kicad-cli" sh scripts/render.sh
+for f in ../../Images/sch/*.svg; do
+    sed -i 's|\(viewBox="[^"]*">\)|\n<rect width="100%" height="100%" fill="#FFFFFF"/>|' "$f"
+done
 ```
 
 Written against kicad-cli 10.0.3.
