@@ -3,3 +3,6 @@
 
 # Gerbers
 **/pcbway_production
+
+# Local tooling
+scripts/
