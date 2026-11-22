@@ -2513,7 +2513,7 @@
 			)
 		)
 	)
-	(global_label "PWM_CH1"
+	(global_label "PWM_B_CH1"
 		(shape bidirectional)
 		(at 110.49 46.99 180)
 		(fields_autoplaced yes)
@@ -2525,7 +2525,7 @@
 		)
 		(uuid "dde9e2a9-bc8d-4a79-95fe-64726a51a319")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 97.4431 46.99 0)
+			(at 95.2055 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2537,7 +2537,7 @@
 			)
 		)
 	)
-	(global_label "PWM_CH1"
+	(global_label "PWM_A_CH1"
 		(shape bidirectional)
 		(at 25.4 46.99 180)
 		(fields_autoplaced yes)
@@ -2549,7 +2549,7 @@
 		)
 		(uuid "e27b7dc4-ee62-4f5b-a885-acd898abfb9e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 12.3531 46.99 0)
+			(at 10.2969 46.99 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3779,7 +3779,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "4d81be87-4c68-4254-8a0f-5b865f0f0e39")
 		(property "Reference" "#PWR013"
 			(at 118.11 30.48 0)
@@ -3792,14 +3791,15 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 118.11 21.59 0)
+		(property "Value" "VIN"
+			(at 116.586 22.86 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
@@ -5260,7 +5260,6 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "ae6d939e-e253-48f6-abd8-8564621548d5")
 		(property "Reference" "#PWR05"
 			(at 33.02 33.02 0)
@@ -5273,14 +5272,15 @@
 				)
 			)
 		)
-		(property "Value" "+3V3"
-			(at 33.02 24.13 0)
+		(property "Value" "VIN"
+			(at 31.496 25.4 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
