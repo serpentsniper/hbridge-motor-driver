@@ -1,5 +1,6 @@
 # KiCad auto-backups
 *-backups/
+*.lck
 
 # Gerbers
 **/pcbway_production
