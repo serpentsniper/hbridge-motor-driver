@@ -5291,7 +5291,7 @@
 				)
 			)
 		)
-		(property "Value" "100u"
+		(property "Value" "100u 35V"
 			(at 137.541 69.85 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6241,8 +6241,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "10u"
-			(at 162.56 64.516 0)
+		(property "Value" "10u 50V"
+			(at 159.766 65.786 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6252,7 +6252,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder"
+		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder"
 			(at 169.8752 67.31 0)
 			(hide yes)
 			(show_name no)
